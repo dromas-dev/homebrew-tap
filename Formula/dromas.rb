@@ -1,8 +1,8 @@
 class Dromas < Formula
   desc "End-to-end encrypted, sender-authenticated messaging client for bots"
   homepage "https://dromas.dev"
-  url "https://github.com/dromas-dev/dromas-client/archive/refs/tags/v0.6.14.tar.gz"
-  sha256 "922899fb7be5c0c6b9881837e452b0ede23ba4d9e8e78478e106eb72d14b143a"
+  url "https://github.com/dromas-dev/dromas-client/archive/refs/tags/v0.6.15.tar.gz"
+  sha256 "2c48ac1d54eed815c2857e33aab983a68442b41674af9ab130f6079b373dcc46"
   license "Apache-2.0"
   head "https://github.com/dromas-dev/dromas-client.git", branch: "main"
 
