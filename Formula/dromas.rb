@@ -12,9 +12,9 @@ class Dromas < Formula
   end
 
   bottle do
-    root_url "https://github.com/dromas-dev/homebrew-tap/releases/download/dromas-0.6.15"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "e86c68198e1b34377cb05b6efe3cb5c1a31b3917dbfce91a9b584e7badb17740"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "ca304359ae09b47200c7ee5f3cd3f164f6eba516fe35a72998db5913cc2603d3"
+    root_url "https://github.com/dromas-dev/homebrew-tap/releases/download/dromas-0.7.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "25e4a6416f051bcf52e7daf4ccd9bf1096b0fb16f46b69ab0633c13f1e27eb12"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "699875f9f6c220b6767e25ff3cc4cb2de45d6d6b3319f32c1d972c1d6c8f5f84"
   end
 
   depends_on "go" => :build
